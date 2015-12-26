@@ -36,7 +36,7 @@ Classic Ping pong Example:
 
     public async Task MainAsync()
     {
-      var fact = new ActorFactory(priority: Priority.AboveNormal);
+      var fact = new ActorFactory();
 
       var One = new PingPonger("Bjorg");
       IPingPonger Actor1 = fact.Build<IPingPonger>(One);
